@@ -6,7 +6,7 @@ Este proyecto ha sido desarrollado como **Trabajo de Fin de Grado (TFG)** del ú
 
 Consiste en el desarrollo de una **página web completamente responsive creada desde cero**, diseñada e implementada sin utilizar plantillas, frameworks ni estructuras predefinidas.
 
-El objetivo principal del proyecto ha sido demostrar conocimientos de **diseño web, maquetación responsive, estructura frontend y diseño visual**, desarrollando todo el código manualmente.
+El objetivo principal del proyecto ha sido demostrar conocimientos de **diseño web, maquetación responsive, estructura frontend y diseño visual**, desarrollando todo el código manualmente, aportando un proyecto totalmente escalable y securizado.
 
 ---
 
