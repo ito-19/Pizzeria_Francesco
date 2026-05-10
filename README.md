@@ -8,6 +8,8 @@ Consiste en el desarrollo de una **página web completamente responsive creada d
 
 El objetivo principal del proyecto ha sido demostrar conocimientos de **diseño web, maquetación responsive, estructura frontend y diseño visual**, desarrollando todo el código manualmente, aportando un proyecto totalmente escalable y securizado.
 
+Por último se ha dockerizado la web hosteandola asi en un servidor local, con url: https://pizzeria.cloudyverse.net/ para facilitar el acceso y la visualización del proyecto.
+
 ---
 
 ## ---- Tecnologías utilizadas ----
