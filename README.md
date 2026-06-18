@@ -1,10 +1,8 @@
-#  TFG DAM – Desarrollo Web Responsive desde Cero // Pizzeria Francesco
+#  Desarrollo Web Responsive desde Cero // Pizzeria Francesco
 
 ## ---- Descripción del proyecto ----
 
-Este proyecto ha sido desarrollado como **Trabajo de Fin de Grado (TFG)** del último curso del ciclo formativo de **Desarrollo de Aplicaciones Multiplataforma (DAM)**.
-
-Consiste en el desarrollo de una **página web completamente responsive creada desde cero**, diseñada e implementada sin utilizar plantillas, frameworks ni estructuras predefinidas.
+Este proyecto consiste en el desarrollo de una **página web completamente responsive creada desde cero**, diseñada e implementada sin utilizar plantillas, frameworks ni estructuras predefinidas.
 
 El objetivo principal del proyecto ha sido demostrar conocimientos de **diseño web, maquetación responsive, estructura frontend y diseño visual**, desarrollando todo el código manualmente, aportando un proyecto totalmente escalable y securizado.
 
@@ -96,7 +94,7 @@ El objetivo ha sido garantizar una experiencia visual y funcional óptima tanto 
 
 ## ---- Objetivos del proyecto ----
 
-Este TFG ha sido realizado con el objetivo de demostrar competencias en:
+Este proyecto ha sido realizado con el objetivo de demostrar competencias en:
 
 - Desarrollo web frontend
 - Maquetación responsive
@@ -131,4 +129,4 @@ Capturas de pantalla del diseño en:
 
 ## ---- Autor ----
 
-Proyecto desarrollado por **iara Sofia Diaz, Yiqun Lin, Ouyue Xiang y Myls Lyel Blanza** como **Trabajo de Fin de Grado (TFG)** del ciclo formativo de **Desarrollo de Aplicaciones Multiplataforma (DAM)**.
+Proyecto desarrollado por **iara Sofia Diaz**.
